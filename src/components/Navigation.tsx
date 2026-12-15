@@ -58,30 +58,6 @@ export default function Navigation({ activeTab, onTabChange }: NavigationProps) 
               </div>
             </div>
             
-            {/* Bolt.new Badge - Desktop */}
-            <a
-              href="https://bolt.new/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-shrink-0 transition-transform hover:scale-105"
-              title="Built with Bolt.new"
-            >
-              <div className="w-8 h-8 bg-black rounded-full flex items-center justify-center shadow-sm hover:shadow-md transition-shadow">
-                <svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="text-white"
-                >
-                  <path
-                    d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"
-                    fill="currentColor"
-                  />
-                </svg>
-              </div>
-            </a>
           </div>
         </div>
         
@@ -167,30 +143,6 @@ export default function Navigation({ activeTab, onTabChange }: NavigationProps) 
           </div>
           
           <div className="flex items-center space-x-3">
-            {/* Bolt.new Badge - Mobile */}
-            <a
-              href="https://bolt.new/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-transform hover:scale-105"
-              title="Built with Bolt.new"
-            >
-              <div className="w-7 h-7 bg-black rounded-full flex items-center justify-center shadow-sm">
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="text-white"
-                >
-                  <path
-                    d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"
-                    fill="currentColor"
-                  />
-                </svg>
-              </div>
-            </a>
             
             <button
               onClick={handleLogout}
